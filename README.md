@@ -7,9 +7,13 @@ by a colour-coded battery ring.
 ## Get it directly from the Elgato Marketplace
 - https://marketplace.elgato.com/product/batterybuddy-b0f1e664-7cfc-4337-a4ce-63397f83fd0e
 
-You can install the plugin directly via the Elgato marketplace.
-
 <img width="619" height="250" alt="image" src="https://github.com/user-attachments/assets/9cf396df-b4d7-49ad-91a5-01b75362c48f" />
+
+Then simply drag'n'drop it to your desired location.
+
+<img width="430" height="144" alt="image" src="https://github.com/user-attachments/assets/88ba7fc3-02d5-4bb2-8ed6-d108dab6a8b9" />
+
+<img width="620" height="250" alt="image" src="https://github.com/user-attachments/assets/fb220fd2-f510-4a61-97f9-6401c22ec960" />
 
 ## Manual download and setup
 
