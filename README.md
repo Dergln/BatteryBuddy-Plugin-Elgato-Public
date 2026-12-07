@@ -4,7 +4,14 @@ Display your devices' battery state directly on Elgato Stream Deck or Stream
 Deck Mobile. Choose a device for each key and see its category icon surrounded
 by a colour-coded battery ring.
 
-## Download and setup
+## Get it directly from the Elgato Marketplace
+- https://marketplace.elgato.com/product/batterybuddy-b0f1e664-7cfc-4337-a4ce-63397f83fd0e
+
+You can install the plugin directly via the Elgato marketplace.
+
+<img width="619" height="250" alt="image" src="https://github.com/user-attachments/assets/9cf396df-b4d7-49ad-91a5-01b75362c48f" />
+
+## Manual download and setup
 
 1. Install or update [BatteryBuddy](https://github.com/Dergln/BatteryBuddy-Public/releases/latest) to version 1.0.15 or newer.
 2. Download the `.streamDeckPlugin` installer from the [latest plugin release](https://github.com/Dergln/BatteryBuddy-Plugin-Elgato-Public/releases/latest).
