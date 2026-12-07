@@ -53,6 +53,7 @@ of the live ring at different battery states.
 https://github.com/user-attachments/assets/1608bd0a-2437-43e8-ac38-b4a4a4076bc0
 
 (Royalty Free Music -> https://www.youtube.com/watch?v=5vnD9r0Ef34&list=PLDcPimbLEWH-GoluJ2kaKhKgL1JsB46om&index=4)
+It's a mindset! 💪
 
 The interface follows Stream Deck's language: English, German, French, Spanish,
 Japanese, Korean, Simplified Chinese and Traditional Chinese. This includes the
