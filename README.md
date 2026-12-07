@@ -56,6 +56,8 @@ Royalty Free Music -> https://www.youtube.com/watch?v=5vnD9r0Ef34&list=PLDcPimbL
 
 It's a mindset! 💪
 
+##  Supported languages / design conventions
+
 The interface follows Stream Deck's language: English, German, French, Spanish,
 Japanese, Korean, Simplified Chinese and Traditional Chinese. This includes the
 action name/tooltip, device selector and categories, and status messages.
