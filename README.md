@@ -51,6 +51,7 @@ of the live ring at different battery states.
 <img width="400" height="200" alt="BatteryBuddy-Plugin-Elgato_2_Gallery" src="https://github.com/user-attachments/assets/1e6c36dc-2ff1-4b49-982b-b5a7d9422f40" /> <img width="400" height="200" alt="BatteryBuddy-Plugin-Elgato_3_Gallery" src="https://github.com/user-attachments/assets/cc457ba8-44f4-479f-8e78-cbdc0fe182a6" />
 
 https://github.com/user-attachments/assets/1608bd0a-2437-43e8-ac38-b4a4a4076bc0
+
 (Royalty Free Music -> https://www.youtube.com/watch?v=5vnD9r0Ef34&list=PLDcPimbLEWH-GoluJ2kaKhKgL1JsB46om&index=4)
 
 The interface follows Stream Deck's language: English, German, French, Spanish,
