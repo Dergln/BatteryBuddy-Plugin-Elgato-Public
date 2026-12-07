@@ -47,8 +47,10 @@ available in Stream Deck; a custom image replaces the dynamic battery icon.
 The screenshots show the current key design and per-device setup, with examples
 of the live ring at different battery states.
 
-<img width="450" height="253" alt="BatteryBuddy-Plugin-Elgato_0_thumbnail" src="https://github.com/user-attachments/assets/fd583193-c877-4aac-b200-ca8543cb156e" /> <img width="450" height="225" alt="BatteryBuddy-Plugin-Elgato_1_thumbnail" src="https://github.com/user-attachments/assets/344d7154-d9ef-4e9c-b3fe-d5511ce9f311" />
-<img width="450" height="225" alt="BatteryBuddy-Plugin-Elgato_2_Gallery" src="https://github.com/user-attachments/assets/1e6c36dc-2ff1-4b49-982b-b5a7d9422f40" /> <img width="450" height="225" alt="BatteryBuddy-Plugin-Elgato_3_Gallery" src="https://github.com/user-attachments/assets/cc457ba8-44f4-479f-8e78-cbdc0fe182a6" />
+<img width="400" height="225" alt="BatteryBuddy-Plugin-Elgato_0_thumbnail" src="https://github.com/user-attachments/assets/fd583193-c877-4aac-b200-ca8543cb156e" /> <img width="400" height="200" alt="BatteryBuddy-Plugin-Elgato_1_thumbnail" src="https://github.com/user-attachments/assets/344d7154-d9ef-4e9c-b3fe-d5511ce9f311" />
+<img width="400" height="200" alt="BatteryBuddy-Plugin-Elgato_2_Gallery" src="https://github.com/user-attachments/assets/1e6c36dc-2ff1-4b49-982b-b5a7d9422f40" /> <img width="400" height="200" alt="BatteryBuddy-Plugin-Elgato_3_Gallery" src="https://github.com/user-attachments/assets/cc457ba8-44f4-479f-8e78-cbdc0fe182a6" />
+
+https://github.com/user-attachments/assets/1608bd0a-2437-43e8-ac38-b4a4a4076bc0
 
 The interface follows Stream Deck's language: English, German, French, Spanish,
 Japanese, Korean, Simplified Chinese and Traditional Chinese. This includes the
